@@ -85,7 +85,9 @@ def render_text(report: dict) -> str:
     lines.append(f"Generated: {report['generated_at']}  |  {ATTRIBUTION}")
     lines.append("=" * 64)
     lines.append("")
-    lines.append(f"RISK SCORE: {report['risk_score']}/100  —  {report['verdict']}")
+    score_txt = report["risk_score"] if report["risk_score"] is not None else "n/a"
+    verdict_txt = report["verdict"] or "n/a"
+    lines.append(f"RISK SCORE: {score_txt}/100  —  {verdict_txt}")
     for f in report["flags"]:
         mark = {"high": "[!!]", "medium": "[!]", "low": "[-]", "info": "[i]"}.get(
             f["severity"], "[?]"
@@ -101,14 +103,15 @@ def render_text(report: dict) -> str:
     lines.append(f"  ATH:             {fmt_usd(p.get('ath_usd'))}  ({fmt_pct(p.get('ath_change_pct'))} from ATH)")
     lines.append("")
     lines.append(f"--- Price history ({h.get('days', 30)}d, CoinGecko) ---")
-    lines.append(f"  30d return:      {fmt_pct(h.get('return_pct'))}")
+    lines.append(f"  {h.get('days', 30)}d return:      {fmt_pct(h.get('return_pct'))}")
     lines.append(f"  Volatility (ann.): {fmt_mag(h.get('volatility_annualized_pct'))}")
     lines.append(f"  Max drawdown:    {fmt_mag(h.get('max_drawdown_pct'), 1)}")
     lines.append("")
     lines.append(f"--- Liquidity (source: {liq.get('source', 'n/a')}) ---")
     lines.append(f"  Total liquidity: {fmt_usd(liq.get('total_usd'))}")
     lines.append(f"  24h DEX volume:  {fmt_usd(liq.get('volume_24h_usd'))}")
-    lines.append(f"  Oldest pool age: {liq.get('oldest_pool_age_days')} days")
+    age = liq.get("oldest_pool_age_days")
+    lines.append(f"  Oldest pool age: {f'{age} days' if age is not None else 'n/a'}")
     for pool in (liq.get("top_pools") or [])[:5]:
         lines.append(
             f"  - {pool.get('dex') or '?'}: liq {fmt_usd(pool.get('liquidity_usd'))}, "

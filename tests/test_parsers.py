@@ -133,6 +133,31 @@ def test_score_risk_high_and_low():
     assert safe[0] >= 70 and safe[1] == "LOWER RISK"
 
 
+def test_history_metrics_coverage():
+    prices = [[i * 86400000, p] for i, p in enumerate([1.0, 1.1, 1.05, 1.2, 1.15])]
+    m = compute_history_metrics(prices)
+    assert m["coverage_days"] == 4.0  # 5 daily closes span 4 days
+
+
+def test_score_risk_days_label():
+    score, _, flags = score_risk(
+        {"volatility_pct": 250, "holders_available": True, "days": 7}
+    )
+    assert any("7 days" in f["detail"] for f in flags)
+
+
+def test_score_risk_holders_reason():
+    _, _, flags = score_risk(
+        {
+            "holders_available": False,
+            "holders_unavailable_reason": "CoinGecko returned no top holders.",
+        }
+    )
+    info = [f for f in flags if f["label"] == "Holder data unavailable"]
+    assert len(info) == 1
+    assert info[0]["detail"] == "CoinGecko returned no top holders."
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:

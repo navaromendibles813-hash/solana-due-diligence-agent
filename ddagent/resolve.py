@@ -9,7 +9,7 @@ Resolution order:
 
 from __future__ import annotations
 
-from .coingecko import CoinGeckoClient
+from .coingecko import ApiKeyRequired, CoinGeckoClient
 
 BASE58_ALPHABET = set("123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz")
 
@@ -64,6 +64,8 @@ def resolve_token(user_input: str, client: CoinGeckoClient) -> dict:
             continue
         try:
             detail = client.coin(coin_id)
+        except ApiKeyRequired:
+            raise
         except Exception:
             continue
         platforms = detail.get("platforms") or {}

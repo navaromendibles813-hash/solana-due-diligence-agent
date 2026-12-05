@@ -108,11 +108,18 @@ def build_report(user_input: str, days: int = 30, strict: bool = False) -> dict:
             metrics = compute_history_metrics(chart.get("prices") or [])
             report["history"] = {**metrics, "days": days, "source": "coingecko"}
             report["sources"].append(f"CoinGecko /coins/{coin_id}/market_chart")
+            cov = metrics.get("coverage_days")
+            if cov is not None and cov < days - 1.0:
+                report["notes"].append(
+                    f"Price history covers only {cov} days (short history); "
+                    f"return is over that window, not the full {days} days."
+                )
         except CoinGeckoError as exc:
             report["notes"].append(f"Price history unavailable: {exc}")
             report["history"] = {"days": days, "source": "coingecko", "points": 0}
     else:
         report["notes"].append("No CoinGecko coin page matched; history skipped.")
+        report["history"] = {"days": days, "source": "coingecko", "points": 0}
 
     # --- Onchain: CoinGecko onchain API when a key is configured ---
     onchain_ok = False
@@ -177,6 +184,10 @@ def build_report(user_input: str, days: int = 30, strict: bool = False) -> dict:
 
     # --- Holders: CoinGecko onchain top holders (needs API key) ---
     holders_available = False
+    holders_reason = (
+        "Holder concentration needs a CoinGecko API key. "
+        "Set COINGECKO_API_KEY to a free Demo key to unlock it."
+    )
     top_holder_pct = None
     top10_pct = None
     if client.has_key:
@@ -198,14 +209,21 @@ def build_report(user_input: str, days: int = 30, strict: bool = False) -> dict:
                     "top": holders[:10],
                     "source": "coingecko-onchain",
                 }
+            else:
+                holders_reason = (
+                    "CoinGecko returned no top holders for this token "
+                    "(not indexed onchain)."
+                )
         except (ApiKeyRequired, CoinGeckoError) as exc:
+            holders_reason = f"Holder data unavailable: {exc}"
             report["notes"].append(f"Holder data unavailable: {exc}")
     if not holders_available:
         report["holders"] = {
             "available": False,
-            "source": "coingecko-onchain (API key required)",
-            "note": "Holder concentration needs a CoinGecko API key. "
-            "Set COINGECKO_API_KEY to a free Demo key to unlock it.",
+            "source": "coingecko-onchain"
+            if client.has_key
+            else "coingecko-onchain (API key required)",
+            "note": holders_reason,
         }
 
     # --- Risk score ---
@@ -226,6 +244,8 @@ def build_report(user_input: str, days: int = 30, strict: bool = False) -> dict:
             "has_website": bool(links.get("homepage")),
             "has_twitter": bool(links.get("twitter")),
             "holders_available": holders_available,
+            "holders_unavailable_reason": holders_reason,
+            "days": days,
         }
     )
     report["risk_score"] = score

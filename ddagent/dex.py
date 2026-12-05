@@ -30,7 +30,10 @@ def fetch_pairs(mint: str, timeout: int = 20) -> list[dict]:
         raise DexScreenerError(f"DexScreener request failed: {exc}") from exc
     if resp.status_code == 429:
         time.sleep(5)
-        resp = requests.get(f"{DEXSCREENER_BASE}/tokens/{mint}", timeout=timeout)
+        try:
+            resp = requests.get(f"{DEXSCREENER_BASE}/tokens/{mint}", timeout=timeout)
+        except requests.RequestException as exc:
+            raise DexScreenerError(f"DexScreener request failed: {exc}") from exc
     if resp.status_code != 200:
         raise DexScreenerError(f"DexScreener HTTP {resp.status_code}")
     data = resp.json()
@@ -49,14 +52,14 @@ def fetch_pairs(mint: str, timeout: int = 20) -> list[dict]:
                 "pair_address": p.get("pairAddress"),
                 "base_token": (p.get("baseToken") or {}).get("symbol"),
                 "quote_token": (p.get("quoteToken") or {}).get("symbol"),
-                "liquidity_usd": liq.get("usd"),
-                "volume_24h_usd": vol.get("h24"),
+                "liquidity_usd": _to_float(liq.get("usd")),
+                "volume_24h_usd": _to_float(vol.get("h24")),
                 "price_usd": _to_float(p.get("priceUsd")),
                 "price_change_24h_pct": _to_float(chg.get("h24")),
                 "txns_24h_buys": h24.get("buys"),
                 "txns_24h_sells": h24.get("sells"),
-                "fdv_usd": p.get("fdv"),
-                "market_cap_usd": p.get("marketCap"),
+                "fdv_usd": _to_float(p.get("fdv")),
+                "market_cap_usd": _to_float(p.get("marketCap")),
                 "created_at_ms": p.get("pairCreatedAt"),
             }
         )

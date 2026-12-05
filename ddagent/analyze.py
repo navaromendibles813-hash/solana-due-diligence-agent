@@ -12,11 +12,22 @@ from datetime import datetime, timezone
 
 
 def compute_history_metrics(prices: list[list]) -> dict:
-    """prices: [[ts_ms, price], ...] from market_chart. Returns metrics."""
-    closes = [p[1] for p in prices if p[1] is not None and p[1] > 0]
+    """prices: [[ts_ms, price], ...] from market_chart. Returns metrics.
+
+    market_chart is requested with interval=daily, so points are daily
+    closes and the sqrt(365) annualization is correct. coverage_days is
+    the actual span covered (first to last point); for a token that
+    launched recently it is shorter than the requested window.
+    """
+    valid = [(p[0], p[1]) for p in prices if p[1] is not None and p[1] > 0]
+    closes = [v[1] for v in valid]
+    coverage_days = (
+        round((valid[-1][0] - valid[0][0]) / 86400000.0, 1) if len(valid) >= 2 else 0.0
+    )
     if len(closes) < 2:
         return {
             "points": len(closes),
+            "coverage_days": coverage_days,
             "return_pct": None,
             "volatility_annualized_pct": None,
             "max_drawdown_pct": None,
@@ -36,6 +47,7 @@ def compute_history_metrics(prices: list[list]) -> dict:
         max_dd = max(max_dd, dd)
     return {
         "points": len(closes),
+        "coverage_days": coverage_days,
         "return_pct": round(ret, 2),
         "volatility_annualized_pct": round(vol, 1),
         "max_drawdown_pct": round(max_dd, 1),
@@ -73,6 +85,7 @@ def score_risk(ctx: dict) -> tuple[int, str, list[dict]]:
     """
     score = 100
     flags: list[dict] = []
+    days = ctx.get("days", 30)
 
     def deduct(points: int, severity: str, label: str, detail: str):
         nonlocal score
@@ -95,19 +108,19 @@ def score_risk(ctx: dict) -> tuple[int, str, list[dict]]:
     if vol is not None:
         if vol > 200:
             deduct(15, "high", "Extreme volatility",
-                   f"Annualized volatility {vol:.0f}% over the last 30 days.")
+                   f"Annualized volatility {vol:.0f}% over the last {days} days.")
         elif vol > 100:
             deduct(8, "medium", "High volatility",
-                   f"Annualized volatility {vol:.0f}% over the last 30 days.")
+                   f"Annualized volatility {vol:.0f}% over the last {days} days.")
 
     ret = ctx.get("return_30d_pct")
     if ret is not None:
         if ret < -50:
-            deduct(12, "medium", "Sharp 30-day decline",
-                   f"Price down {ret:.1f}% over the last 30 days.")
+            deduct(12, "medium", f"Sharp {days}-day decline",
+                   f"Price down {ret:.1f}% over the last {days} days.")
         elif ret < -25:
-            deduct(8, "medium", "Steep 30-day decline",
-                   f"Price down {ret:.1f}% over the last 30 days.")
+            deduct(8, "medium", f"Steep {days}-day decline",
+                   f"Price down {ret:.1f}% over the last {days} days.")
 
     ath = ctx.get("ath_change_pct")
     if ath is not None and ath < -90:
@@ -129,7 +142,8 @@ def score_risk(ctx: dict) -> tuple[int, str, list[dict]]:
                f"Top 10 holders own {top10:.1f}% of supply.")
     if not ctx.get("holders_available", False):
         flags.append({"severity": "info", "label": "Holder data unavailable",
-                      "detail": "Holder concentration needs a CoinGecko API key."})
+                      "detail": ctx.get("holders_unavailable_reason")
+                      or "Holder concentration needs a CoinGecko API key."})
 
     age = ctx.get("oldest_pool_age_days")
     if age is not None and age < 7:
