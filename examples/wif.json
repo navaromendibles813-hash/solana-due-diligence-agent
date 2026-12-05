@@ -1,0 +1,196 @@
+{
+  "generated_at": "2026-12-05T10:34:06.589480+00:00",
+  "attribution": "Data by CoinGecko API",
+  "token": {
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "symbol": "WIF",
+    "coin_id": "dogwifcoin",
+    "name": "dogwifhat",
+    "links": {
+      "homepage": "https://dogwifcoin.org",
+      "twitter": "dogwifcoin",
+      "telegram": "dogwifcoin"
+    }
+  },
+  "price": {
+    "price_usd": 0.112828,
+    "change_24h_pct": -18.420747886095747,
+    "market_cap_usd": 112408012.31412254,
+    "volume_24h_usd": 58993769.90307086,
+    "source": "coingecko",
+    "total_supply": 998926392.0,
+    "circulating_supply": 998926392.0,
+    "ath_usd": 4.83,
+    "ath_change_pct": -97.6552
+  },
+  "history": {
+    "points": 31,
+    "return_pct": -30.32,
+    "volatility_annualized_pct": 94.9,
+    "max_drawdown_pct": 31.3,
+    "days": 30,
+    "source": "coingecko"
+  },
+  "liquidity": {
+    "total_usd": 3346831.65,
+    "volume_24h_usd": 1160959.63,
+    "top_pools": [
+      {
+        "pool_address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+        "name": "$WIF / SOL",
+        "dex": "raydium",
+        "created_at": "2023-11-20T20:10:04Z",
+        "fdv_usd": 112878225.301453,
+        "market_cap_usd": 112888412.138736,
+        "reserve_usd": 3180197.0099,
+        "liquidity_usd": 3180197.0099,
+        "volume_24h_usd": 887419.019558284,
+        "price_change_24h_pct": -18.16,
+        "txns_24h_buys": 3312,
+        "txns_24h_sells": 3163,
+        "base_price_usd": 0.1130097403
+      },
+      {
+        "pool_address": "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1",
+        "name": "$WIF / SOL",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:06Z",
+        "fdv_usd": 111583650.617049,
+        "market_cap_usd": 111593720.623813,
+        "reserve_usd": 80067.7724,
+        "liquidity_usd": 80067.7724,
+        "volume_24h_usd": 219317.692623318,
+        "price_change_24h_pct": -19.24,
+        "txns_24h_buys": 9897,
+        "txns_24h_sells": 10405,
+        "base_price_usd": 0.1117136573
+      },
+      {
+        "pool_address": "6YxMPqMWHVq6NNdfH2cgJFWjK6fwa5KUbixgszauenbP",
+        "name": "wifout / $WIF",
+        "dex": "raydium",
+        "created_at": "2026-09-15T14:20:58Z",
+        "fdv_usd": 112863614.449604,
+        "market_cap_usd": 112873799.968313,
+        "reserve_usd": 15603.6506,
+        "liquidity_usd": 15603.6506,
+        "volume_24h_usd": 2324.0455717687,
+        "price_change_24h_pct": -18.97,
+        "txns_24h_buys": 19,
+        "txns_24h_sells": 11,
+        "base_price_usd": 4.070088637e-05
+      },
+      {
+        "pool_address": "ADEjbFryutjfrJTpZfFPRMFhF7XBisPY63Awe79EVhe9",
+        "name": "$WIF / USDC",
+        "dex": "meteora",
+        "created_at": "2024-07-18T20:36:01Z",
+        "fdv_usd": 131367445.516264,
+        "market_cap_usd": 131379300.936459,
+        "reserve_usd": 12520.6823,
+        "liquidity_usd": 12520.6823,
+        "volume_24h_usd": 698.5259481015,
+        "price_change_24h_pct": -6.75,
+        "txns_24h_buys": 1,
+        "txns_24h_sells": 13,
+        "base_price_usd": 0.1315205024
+      },
+      {
+        "pool_address": "6qgyDW4fHvpTAmfNZvPAuETEbVwRKFVAuuHfNzvEmPkY",
+        "name": "$WIF / SOL",
+        "dex": "orca",
+        "created_at": "2023-12-11T23:23:03Z",
+        "fdv_usd": 114084665.871364,
+        "market_cap_usd": 114094961.585393,
+        "reserve_usd": 10436.2523,
+        "liquidity_usd": 10436.2523,
+        "volume_24h_usd": 1180.5681404262,
+        "price_change_24h_pct": -17.32,
+        "txns_24h_buys": 161,
+        "txns_24h_sells": 153,
+        "base_price_usd": 0.1142175865
+      }
+    ],
+    "oldest_pool_age_days": 1110.6,
+    "source": "coingecko-onchain"
+  },
+  "holders": {
+    "available": true,
+    "top_holder_pct": 17.6092,
+    "top10_pct": 45.37,
+    "top": [
+      {
+        "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+        "amount": "175887378.238713",
+        "percentage": 17.6092
+      },
+      {
+        "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "amount": "109101533.702538",
+        "percentage": 10.9229
+      },
+      {
+        "address": "CMivUnnbDHxLq9ChV1bSuiQE5ycZf6JVvFFDePMHhHYK",
+        "amount": "40000013.141598",
+        "percentage": 4.0047
+      },
+      {
+        "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+        "amount": "24455260.91975",
+        "percentage": 2.4484
+      },
+      {
+        "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+        "amount": "22705665.149169",
+        "percentage": 2.2732
+      },
+      {
+        "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+        "amount": "21049135.538647",
+        "percentage": 2.1074
+      },
+      {
+        "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+        "amount": "16482513.877564",
+        "percentage": 1.6502
+      },
+      {
+        "address": "DCCkmmxPBS7MydoLZpNwr9NuxEdRr2UFkqr8sh9KT131",
+        "amount": "15458579.049641",
+        "percentage": 1.5477
+      },
+      {
+        "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+        "amount": "14066344.383111",
+        "percentage": 1.4083
+      },
+      {
+        "address": "3LzmBquLMap6ak2ofyeDbH99VhJ84k336RJzkLBwq3b1",
+        "amount": "13968357.42889",
+        "percentage": 1.3985
+      }
+    ],
+    "source": "coingecko-onchain"
+  },
+  "risk_score": 77,
+  "verdict": "LOWER RISK",
+  "flags": [
+    {
+      "severity": "medium",
+      "label": "Steep 30-day decline",
+      "detail": "Price down -30.3% over the last 30 days."
+    },
+    {
+      "severity": "medium",
+      "label": "Far below all-time high",
+      "detail": "Price is -97.7% below its all-time high."
+    }
+  ],
+  "sources": [
+    "CoinGecko /simple/token_price/solana",
+    "CoinGecko /coins/dogwifcoin",
+    "CoinGecko /coins/dogwifcoin/market_chart",
+    "CoinGecko /onchain/networks/solana"
+  ],
+  "notes": []
+}

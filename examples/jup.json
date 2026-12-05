@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-05T10:34:04.314057+00:00",
+  "attribution": "Data by CoinGecko API",
+  "token": {
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "symbol": "JUP",
+    "coin_id": "jupiter-exchange-solana",
+    "name": "Jupiter",
+    "links": {
+      "homepage": null,
+      "twitter": "JupiterExchange",
+      "telegram": "jup_marketing"
+    }
+  },
+  "price": {
+    "price_usd": 0.181665,
+    "change_24h_pct": -20.93538693888613,
+    "market_cap_usd": 600065403.1436378,
+    "volume_24h_usd": 59274955.55909635,
+    "source": "coingecko",
+    "total_supply": 6861485485.587731,
+    "circulating_supply": 3319369204.37,
+    "ath_usd": 2.0,
+    "ath_change_pct": -90.89416
+  },
+  "history": {
+    "points": 31,
+    "return_pct": -24.41,
+    "volatility_annualized_pct": 121.4,
+    "max_drawdown_pct": 32.0,
+    "days": 30,
+    "source": "coingecko"
+  },
+  "liquidity": {
+    "total_usd": 2894306.93,
+    "volume_24h_usd": 10763713.18,
+    "top_pools": [
+      {
+        "pool_address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+        "name": "JUP / SOL",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "fdv_usd": 1278691700.26696,
+        "market_cap_usd": 618590524.547513,
+        "reserve_usd": 1301156.7203,
+        "liquidity_usd": 1301156.7203,
+        "volume_24h_usd": 3927884.64722927,
+        "price_change_24h_pct": -18.89,
+        "txns_24h_buys": 1558,
+        "txns_24h_sells": 1511,
+        "base_price_usd": 0.1863578549
+      },
+      {
+        "pool_address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+        "name": "JUP / SOL",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:03Z",
+        "fdv_usd": 1234603217.60598,
+        "market_cap_usd": 597261913.74159,
+        "reserve_usd": 371118.7947,
+        "liquidity_usd": 371118.7947,
+        "volume_24h_usd": 3557559.01980289,
+        "price_change_24h_pct": -21.63,
+        "txns_24h_buys": 14218,
+        "txns_24h_sells": 14235,
+        "base_price_usd": 0.1799323537
+      },
+      {
+        "pool_address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+        "name": "JUP / JitoSOL",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "fdv_usd": 1250594693.59466,
+        "market_cap_usd": 604998083.076275,
+        "reserve_usd": 274635.9687,
+        "liquidity_usd": 274635.9687,
+        "volume_24h_usd": 153545.72578055,
+        "price_change_24h_pct": -19.63,
+        "txns_24h_buys": 402,
+        "txns_24h_sells": 384,
+        "base_price_usd": 0.182262968
+      },
+      {
+        "pool_address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+        "name": "JUP / USDC",
+        "dex": "meteora",
+        "created_at": "2024-05-27T22:12:00Z",
+        "fdv_usd": 1255371071.6997,
+        "market_cap_usd": 607308743.446416,
+        "reserve_usd": 167157.2604,
+        "liquidity_usd": 167157.2604,
+        "volume_24h_usd": 582558.342766971,
+        "price_change_24h_pct": -20.9,
+        "txns_24h_buys": 1162,
+        "txns_24h_sells": 1365,
+        "base_price_usd": 0.1829590823
+      },
+      {
+        "pool_address": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+        "name": "JUP / SOL",
+        "dex": "meteora",
+        "created_at": "2024-04-24T11:12:00Z",
+        "fdv_usd": 1256352045.91643,
+        "market_cap_usd": 607783307.686701,
+        "reserve_usd": 150806.1448,
+        "liquidity_usd": 150806.1448,
+        "volume_24h_usd": 316692.70053999,
+        "price_change_24h_pct": -20.07,
+        "txns_24h_buys": 748,
+        "txns_24h_sells": 837,
+        "base_price_usd": 0.1831020505
+      }
+    ],
+    "oldest_pool_age_days": 1041.1,
+    "source": "coingecko-onchain"
+  },
+  "holders": {
+    "available": true,
+    "top_holder_pct": 24.776,
+    "top10_pct": 64.66,
+    "top": [
+      {
+        "address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+        "amount": "1700000000.10888",
+        "percentage": 24.776
+      },
+      {
+        "address": "61aq585V8cR2sZBeawJFt2NPqmN7zDi1sws4KLs5xHXV",
+        "amount": "1682700001.58308",
+        "percentage": 24.5238
+      },
+      {
+        "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+        "amount": "198712451.787636",
+        "percentage": 2.8961
+      },
+      {
+        "address": "FVhQ3QHvXudWSdGix2sdcG47YmrmUxRhf3KCBmiKfekf",
+        "amount": "173404950.752821",
+        "percentage": 2.5272
+      },
+      {
+        "address": "6DByueU46di4eSLW19Q5dg3oCBGL4knENTtHqVxrWA3P",
+        "amount": "159890361.0",
+        "percentage": 2.3303
+      },
+      {
+        "address": "Any5gL74oUQy9Psb3goym9STaYMau4CMrTkryS37T7iz",
+        "amount": "130282971.024728",
+        "percentage": 1.8988
+      },
+      {
+        "address": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
+        "amount": "126376933.041118",
+        "percentage": 1.8418
+      },
+      {
+        "address": "CPZmKkAhD2wv1Z21EUZvdH8ZeSD13geAnSfyVBwcW8XK",
+        "amount": "103869516.852063",
+        "percentage": 1.5138
+      },
+      {
+        "address": "6wsjaQTidXNqmPDw4st2yMtFmTk7yyBEox5SydFQeJe7",
+        "amount": "94414767.978779",
+        "percentage": 1.376
+      },
+      {
+        "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+        "amount": "67300002.0",
+        "percentage": 0.9808
+      }
+    ],
+    "source": "coingecko-onchain"
+  },
+  "risk_score": 50,
+  "verdict": "MODERATE RISK",
+  "flags": [
+    {
+      "severity": "medium",
+      "label": "High volatility",
+      "detail": "Annualized volatility 121% over the last 30 days."
+    },
+    {
+      "severity": "medium",
+      "label": "Far below all-time high",
+      "detail": "Price is -90.9% below its all-time high."
+    },
+    {
+      "severity": "high",
+      "label": "Top holder concentration",
+      "detail": "Largest holder owns 24.8% of supply."
+    },
+    {
+      "severity": "high",
+      "label": "Holder concentration",
+      "detail": "Top 10 holders own 64.7% of supply."
+    }
+  ],
+  "sources": [
+    "CoinGecko /simple/token_price/solana",
+    "CoinGecko /coins/jupiter-exchange-solana",
+    "CoinGecko /coins/jupiter-exchange-solana/market_chart",
+    "CoinGecko /onchain/networks/solana"
+  ],
+  "notes": []
+}

@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-12-05T10:34:09.114647+00:00",
+  "attribution": "Data by CoinGecko API",
+  "token": {
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "symbol": "BONK",
+    "coin_id": "bonk",
+    "name": "Bonk",
+    "links": {
+      "homepage": "https://www.bonkcoin.com/",
+      "twitter": "bonk_inu",
+      "telegram": ""
+    }
+  },
+  "price": {
+    "price_usd": 1.7e-06,
+    "change_24h_pct": -15.4690676383194,
+    "market_cap_usd": 149111401.68375093,
+    "volume_24h_usd": 36818847.82353141,
+    "source": "coingecko",
+    "total_supply": 87994263063841.11,
+    "circulating_supply": 87994263048839.08,
+    "ath_usd": 5.825e-05,
+    "ath_change_pct": -97.07028
+  },
+  "history": {
+    "points": 31,
+    "return_pct": -39.68,
+    "volatility_annualized_pct": 100.9,
+    "max_drawdown_pct": 40.2,
+    "days": 30,
+    "source": "coingecko"
+  },
+  "liquidity": {
+    "total_usd": 666599.31,
+    "volume_24h_usd": 1248111.92,
+    "top_pools": [
+      {
+        "pool_address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+        "name": "Bonk / USDC",
+        "dex": "meteora",
+        "created_at": "2026-05-01T01:08:20Z",
+        "fdv_usd": 148670437.695733,
+        "market_cap_usd": 148670437.695733,
+        "reserve_usd": 170047.7683,
+        "liquidity_usd": 170047.7683,
+        "volume_24h_usd": 172611.297902933,
+        "price_change_24h_pct": -15.38,
+        "txns_24h_buys": 942,
+        "txns_24h_sells": 1064,
+        "base_price_usd": 1.689546938e-06
+      },
+      {
+        "pool_address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "name": "Bonk / SOL",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:04Z",
+        "fdv_usd": 149244436.152826,
+        "market_cap_usd": 149244436.152826,
+        "reserve_usd": 167950.851,
+        "liquidity_usd": 167950.851,
+        "volume_24h_usd": 803766.856681899,
+        "price_change_24h_pct": -15.72,
+        "txns_24h_buys": 10258,
+        "txns_24h_sells": 12355,
+        "base_price_usd": 1.696070073e-06
+      },
+      {
+        "pool_address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+        "name": "Bonk / SOL",
+        "dex": "orca",
+        "created_at": "2023-07-05T14:39:01Z",
+        "fdv_usd": 154908707.028053,
+        "market_cap_usd": 154908707.028053,
+        "reserve_usd": 73696.6164,
+        "liquidity_usd": 73696.6164,
+        "volume_24h_usd": 1961.6604895999,
+        "price_change_24h_pct": -12.18,
+        "txns_24h_buys": 244,
+        "txns_24h_sells": 74,
+        "base_price_usd": 1.760440984e-06
+      },
+      {
+        "pool_address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+        "name": "Bonk / USDC",
+        "dex": "zerofi",
+        "created_at": "2026-06-16T19:28:58Z",
+        "fdv_usd": 153053283.755856,
+        "market_cap_usd": 153053283.755856,
+        "reserve_usd": 58815.115,
+        "liquidity_usd": 58815.115,
+        "volume_24h_usd": 145733.035382596,
+        "price_change_24h_pct": -13.66,
+        "txns_24h_buys": 872,
+        "txns_24h_sells": 1643,
+        "base_price_usd": 1.739355254e-06
+      },
+      {
+        "pool_address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+        "name": "Bonk / SOL",
+        "dex": "orca",
+        "created_at": "2023-07-05T14:33:04Z",
+        "fdv_usd": 150029420.830276,
+        "market_cap_usd": 150029420.830276,
+        "reserve_usd": 43502.3534,
+        "liquidity_usd": 43502.3534,
+        "volume_24h_usd": 19597.565698056,
+        "price_change_24h_pct": -14.96,
+        "txns_24h_buys": 772,
+        "txns_24h_sells": 575,
+        "base_price_usd": 1.704990935e-06
+      }
+    ],
+    "oldest_pool_age_days": 1430.1,
+    "source": "coingecko-onchain"
+  },
+  "holders": {
+    "available": true,
+    "top_holder_pct": 10.3951,
+    "top10_pct": 40.78,
+    "top": [
+      {
+        "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+        "amount": "9147095173273.732",
+        "percentage": 10.3951
+      },
+      {
+        "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "amount": "8346946754592.07",
+        "percentage": 9.4858
+      },
+      {
+        "address": "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
+        "amount": "5310783022158.614",
+        "percentage": 6.0354
+      },
+      {
+        "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+        "amount": "2666259756970.93",
+        "percentage": 3.03
+      },
+      {
+        "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+        "amount": "2597511406342.3955",
+        "percentage": 2.9519
+      },
+      {
+        "address": "DDrxSAP14UxBJ9Xz2EaqM9WSTuavX6SuBNtsDpiVhGr6",
+        "amount": "2205333574888.82",
+        "percentage": 2.5062
+      },
+      {
+        "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+        "amount": "1781757000604.9482",
+        "percentage": 2.0249
+      },
+      {
+        "address": "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
+        "amount": "1571823667758.14",
+        "percentage": 1.7863
+      },
+      {
+        "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+        "amount": "1163790690676.0654",
+        "percentage": 1.3226
+      },
+      {
+        "address": "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
+        "amount": "1093922415477.8933",
+        "percentage": 1.2432
+      }
+    ],
+    "source": "coingecko-onchain"
+  },
+  "risk_score": 69,
+  "verdict": "MODERATE RISK",
+  "flags": [
+    {
+      "severity": "medium",
+      "label": "High volatility",
+      "detail": "Annualized volatility 101% over the last 30 days."
+    },
+    {
+      "severity": "medium",
+      "label": "Steep 30-day decline",
+      "detail": "Price down -39.7% over the last 30 days."
+    },
+    {
+      "severity": "medium",
+      "label": "Far below all-time high",
+      "detail": "Price is -97.1% below its all-time high."
+    }
+  ],
+  "sources": [
+    "CoinGecko /simple/token_price/solana",
+    "CoinGecko /coins/bonk",
+    "CoinGecko /coins/bonk/market_chart",
+    "CoinGecko /onchain/networks/solana"
+  ],
+  "notes": []
+}
